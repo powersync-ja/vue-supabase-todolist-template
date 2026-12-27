@@ -6,7 +6,7 @@ Offline-first Vue apps enable instantly reactive user experiences by leveraging 
 
 ## Prerequisites
 
-Before diving in, ensure you have active accounts with both Supabase and PowerSync. If you haven't signed up yet, do not worry, you can get started for free [here](https://accounts.journeyapps.com/portal/free-trial?powersync=true&__hstc=156206116.8d466f99b6f735f148d11d10c8ec3b93.1714389194534.1714415338564.1714976498368.4&__hssc=156206116.1.1714976498368&__hsfp=3997489276), and with Supabase [here](https://supabase.com/dashboard/sign-in?). Additionally, make sure you have Vue set up on your system.
+Before diving in, ensure you have active accounts with both Supabase and PowerSync. If you haven't signed up yet, do not worry, you can get started for free [here](https://accounts.powersync.com/portal/powersync-signup), and with Supabase [here](https://supabase.com/dashboard/sign-in?). Additionally, make sure you have Vue set up on your system.
 
 We will cover the following steps:
 
